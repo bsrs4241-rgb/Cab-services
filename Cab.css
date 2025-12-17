@@ -1,0 +1,64 @@
+body {
+    background: #f8d948;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+.page {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: black;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    background: black;
+    color: gold;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #333;
+}
+
+.back-btn {
+    background: #444;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    width: 260px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 2px solid black;
+}
+
+.info-text {
+    background: #fff7b3;
+    padding: 12px;
+    border-left: 4px solid black;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+#result, #adminResult {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}

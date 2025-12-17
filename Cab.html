@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cab Service</title>
+    <link rel="stylesheet" href="Cab.css">
+</head>
+<body>
+
+    <!-- HOME PAGE -->
+    <div id="home-page" class="page active">
+
+        <h1>Welcome to Cab Service</h1>
+        <p>Fast • Safe • Reliable</p>
+
+        <button id="adminBtn">Admin</button>
+        <button id="passengerBtn">Passenger</button>
+    </div>
+
+
+    <!-- ADMIN PAGE -->
+    <div id="admin-page" class="page">
+
+        <h2>Admin Login</h2>
+
+        <input type="password" id="adminPassword" placeholder="Enter 4 digit password">
+        <button id="loginAdmin">Login</button>
+
+        <div id="adminResult"></div>
+
+        <button class="back-btn" onclick="goHome()">Back</button>
+    </div>
+
+
+    <!-- PASSENGER PAGE -->
+    <div id="passenger-page" class="page">
+        <h2>Passenger Portal</h2>
+
+        <p class="info-text">
+            Cab services available for <strong>
+                Layerpet, Santhapet, Gandhi Road, Court Centre, Bustand, Railway Station
+            </strong>
+        </p>
+
+        <label>Pickup Location:</label>
+        <input id="pickup" type="text" placeholder="Enter pickup location">
+
+        <label>Drop Location:</label>
+        <input id="drop" type="text" placeholder="Enter drop location">
+
+        <button id="checkFare">Check Fare</button>
+
+        <div id="result"></div>
+
+        <button class="back-btn" onclick="goHome()">Back</button>
+    </div>
+
+    <script src="Cab.js"></script>
+</body>
+</html>
